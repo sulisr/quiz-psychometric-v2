@@ -1,8 +1,4 @@
 export const STATIC_USERS = [
-  {
-    "participantName": "A AFRIADI ALI",
-    "carrier": "KMDI"
-  },
   {"participantName":"Muh. Rifki","carrier":"BJU"},
   {"participantName":"Stevanus pieter","carrier":"JSS"},
   {"participantName":"RIJAL","carrier":"BJU"},
@@ -57,7 +53,7 @@ export const STATIC_USERS = [
   {"participantName":"M Said","carrier":"UTI"},
   {"participantName":"Muhammad Ridwan","carrier":"UTI"},
   {"participantName":"Nasrullah","carrier":"UTI"},
-  {"participantName":"Rahman","carrier":"UTI"},
+  {"participantName":"Rahman (UTI)","carrier":"UTI"},
   {"participantName":"Rijal","carrier":"UTI"},
   {"participantName":"RINO","carrier":"UTI"},
   {"participantName":"Samsul","carrier":"UTI"},
@@ -3195,10 +3191,6 @@ export const STATIC_USERS = [
   {
     "participantName": "M. RISKAN",
     "carrier": "ACT"
-  },
-  {
-    "participantName": "M. Said",
-    "carrier": "UTI"
   },
   {
     "participantName": "M. SAMSUL ARIFIN",
