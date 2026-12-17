@@ -1,5 +1,6 @@
 export const STATIC_USERS = [
   {"participantName":"Muh. Rifki","carrier":"BJU"},
+  {"participantName":"CHARIS NURCHUSAINI","carrier":"TRANSJAYA"},
   {"participantName":"Stevanus pieter","carrier":"JSS"},
   {"participantName":"RIJAL","carrier":"BJU"},
   {"participantName":"BUSTAM DG MAJJA","carrier":"BJU"},
